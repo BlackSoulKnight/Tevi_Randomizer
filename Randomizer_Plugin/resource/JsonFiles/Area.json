@@ -1511,6 +1511,7 @@
             "Connections": [
                 {
                     "Exit": "Pre Swamp",
+                    "Method": "(ITEM_AirDash || ITEM_ORB || ITEM_KNIFE) && (ITEM_LINEBOMB || ITEM_AREABOMB)"
                 },
                 {
                     "Exit": "T_Skeleton",
