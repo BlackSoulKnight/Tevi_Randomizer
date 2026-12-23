@@ -450,6 +450,13 @@ namespace TeviRandomizer
         public string getLocPlayerName(string Location) => locations.ContainsKey(Location) ? PlayerNames[locations[Location].player] : "Yourself";
         public string getLocPlayerName(ItemList.Type item, byte slot) => getLocPlayerName(LocationTracker.APLocationName[$"{item} #{slot}"]);
 
+        public void ChangeRoom(int x,int y,int area)
+        {
+            if (!isConnected) return;
+            session.DataStorage[Scope.Slot, "currentRoom"] = new List<int>() {x,y,area};
+        }
+
+
         private static Dictionary<long,Hint> PlayerHints = new Dictionary<long,Hint>();
         private static Queue<Hint> PlayerHintQueue = new();
         private Action<Hint[]> HintPackage = (hints) =>

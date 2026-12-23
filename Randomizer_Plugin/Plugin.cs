@@ -253,6 +253,14 @@ namespace TeviRandomizer
 
         }
 
+        [HarmonyPatch(typeof(WorldManager), "ChangeRoom")]
+        [HarmonyPostfix]
+        static void ChangeRoom(WorldManager __instance)
+        {
+            ArchipelagoInterface.Instance.ChangeRoom(__instance.CurrentRoomX, __instance.CurrentRoomY,__instance.Area);
+        }
+
+
         [HarmonyPatch(typeof(Localize), "GetLocalizeTextWithKeyword")]
         [HarmonyPrefix]
         static bool addLan(ref List<Localize.SystemText> ___jsonlistSysTxt, ref Dictionary<string, Localize.SystemText> ___jsonlistSysTxtDictionary)
