@@ -8346,7 +8346,7 @@
         "slotId": 1,
         "Requirement": [
             {
-                "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB || ITEM_KNIFE) && (ITEM_JETPACK || ITEM_AirDash || ITEM_DOUBLEJUMP)",
+                "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB || ITEM_KNIFE) && (ITEM_JETPACK || ITEM_AirDash || ITEM_DOUBLEJUMP) && ITEM_SLIDE",
                 "Difficulty": 0
             }
         ],
@@ -8369,7 +8369,7 @@
         "slotId": 1,
         "Requirement": [
             {
-                "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB || ITEM_KNIFE) && (ITEM_JETPACK || ITEM_AirDash || ITEM_DOUBLEJUMP)",
+                "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB || ITEM_KNIFE) && (ITEM_JETPACK || ITEM_AirDash || ITEM_DOUBLEJUMP) && ITEM_SLIDE",
                 "Difficulty": 0
             }
         ],
