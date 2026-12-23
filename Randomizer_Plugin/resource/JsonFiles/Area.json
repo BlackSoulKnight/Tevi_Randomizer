@@ -882,6 +882,10 @@
                 {
                     "Exit": "Pestilence_Range",
                     "Method": ""
+                },
+                {
+                    "Exit": "Teleporter Ulvosa",
+                    "Method": "((ITEM_LINEBOMB || ITEM_AREABOMB) && ChargeShot && (HiddenP || ITEM_SLIDE))"
                 }
             ]
         }
@@ -1707,6 +1711,10 @@
             "Name": "Valhalla City",
             "Connections": [
                 {
+                    "Exit": "Teleporter Valhalla City",
+                    "Method": "(ITEM_SLIDE && (ITEM_AREABOMB || ITEM_LINEBOMB))"
+                },
+                {
                     "Exit": "Valhalla City Shop",
                     "Method": "ITEM_AirshipPass"
                 },
@@ -1809,11 +1817,19 @@
                     "Method": "ChargeShot && (ITEM_AREABOMB || HiddenP)"
                 },
                 {
+                    "Exit": "Teleporter Heaven Valley West",
+                    "Method": ""
+                },
+                {
                     "Exit": "West Breath Enemies",
                     "Method": ""
                 },
                 {
                     "Exit": "Shieldbot_Forest",
+                    "Method": ""
+                },
+                {
+                    "Exit": "Teleporter Heaven Valley West",
                     "Method": ""
                 },
                 {
@@ -1862,6 +1878,10 @@
                     "Method": ""
                 },
                 {
+                    "Exit": "Teleporter Ruins",
+                    "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB)"
+                },
+                {
                     "Exit": "Ruinserf",
                     "Method": ""
                 }
@@ -1875,6 +1895,10 @@
                 {
                     "Exit": "Sinner's Oath",
                     "Method": "ChargeShot && (ITEM_LINEBOMB || ITEM_AREABOMB) && (HiddenP || (ITEM_SLIDE && ITEM_Rotater && (ITEM_AirDash || ITEM_JETPACK || ITEM_DOUBLEJUMP)))"
+                },
+                {
+                    "Exit": "Teleporter Sinner's Oath",
+                    "Method": ""
                 },
                 {
                     "Exit": "2301",
@@ -1942,6 +1966,10 @@
                 {
                     "Exit": "Relicts",
                     "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB)"
+                },
+                {
+                    "Exit": "Teleporter Relicts",
+                    "Method": ""
                 },
                 {
                     "Exit": "2406",
@@ -2078,6 +2106,10 @@
             "Name": "Lab",
             "Connections": [
                 {
+                    "Exit": "Teleporter Lab",
+                    "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB) && ITEM_SLIDE"
+                },
+                {
                     "Exit": "Lab Hub",
                     "Method": "ITEM_SLIDE"
                 },
@@ -2163,6 +2195,10 @@
             "Name": "Gallery of Mirrors East",
             "Connections": [
                 {
+                    "Exit": "Teleporter Gallery East",
+                    "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB)"
+                },
+                {
                     "Exit": "Gallery of Souls Entrance",
                     "Method": ""
                 },
@@ -2218,6 +2254,10 @@
             "Name": "Gallery of Souls Boss Area",
             "Connections": [
                 {
+                    "Exit": "Teleporter Frank Boss",
+                    "Method": "ITEM_AREABOMB || (ITEM_LINEBOMB && ITEM_BombLengthExtend 3)) && ITEM_SLIDE && ( ITEM_AntiDecay || ITEM_ZCrystal)"
+                },
+                {
                     "Exit": "Gallery of Souls to Sea",
                     "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB)"
                 },
@@ -2262,6 +2302,10 @@
                     "Method": "HiddenP && ((ITEM_DOUBLEJUMP && ITEM_JETPACK)|| ITEM_JETPACK 3)"
                 },
                 {
+                    "Exit": "Teleporter BlushWood",
+                    "Method": ""
+                },
+                {
                     "Exit": "Mouse_Forest",
                     "Method": ""
                 },
@@ -2284,6 +2328,10 @@
         {
             "Name": "EverGarden",
             "Connections": [
+                {
+                    "Exit": "Teleporter Evernight Garden",
+                    "Method": "ITEM_DOUBLEJUMP"
+                },
                 {
                     "Exit": "EverGarden BossPath",
                     "Method": "ITEM_DOUBLEJUMP"
