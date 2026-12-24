@@ -1,8 +1,7 @@
 ﻿using Character;
 using HarmonyLib;
-using System;
 using System.Collections.Generic;
-using System.Text;
+using System.Reflection.Emit;
 
 namespace TeviRandomizer.Bonus_Features
 {
@@ -25,6 +24,8 @@ namespace TeviRandomizer.Bonus_Features
                 ___cb_perfer.spranim_prefer.ToggleOther(0);
                 ___cb_perfer.SetHitboxStarted(on: false);
                 ___cb_perfer.ChangeLogicStatus(PlayerLogicState.TEVI_GROUND_ITEM);
+                ___cb_perfer.cphy_perfer.areabombTrigger = 1;
+                __instance.SetCounter(19, 0f);
                 __result = true;
             }
         }
