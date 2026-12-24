@@ -1658,6 +1658,10 @@
                     "Method": "ITEM_SLIDE &&  ITEM_Rotater"
                 },
                 {
+                    "Exit": "Teleporter Heaven Valley East",
+                    "Method": ""
+                },
+                {
                     "Exit": "Valley East Enemies",
                     "Method": ""
                 },
@@ -1755,6 +1759,10 @@
                     "Method": "(ITEM_LINEBOMB || ITEM_AREABOMB) && (RabbitWalljump || ITEM_DOUBLEJUMP || ITEM_JETPACK || ITEM_AirDash)"
                 },
                 {
+                    "Exit": "Teleporter Valhalla Breath West",
+                    "Method": ""
+                },
+                {
                     "Exit": "2101",
                     "Method": ""
                 },
@@ -1826,10 +1834,6 @@
                 },
                 {
                     "Exit": "Shieldbot_Forest",
-                    "Method": ""
-                },
-                {
-                    "Exit": "Teleporter Heaven Valley West",
                     "Method": ""
                 },
                 {
