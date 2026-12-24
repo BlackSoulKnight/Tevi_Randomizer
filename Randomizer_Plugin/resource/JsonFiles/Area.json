@@ -2255,7 +2255,7 @@
             "Connections": [
                 {
                     "Exit": "Teleporter Frank Boss",
-                    "Method": "ITEM_AREABOMB || (ITEM_LINEBOMB && ITEM_BombLengthExtend 3)) && ITEM_SLIDE && ( ITEM_AntiDecay || ITEM_ZCrystal)"
+                    "Method": "(ITEM_AREABOMB || (ITEM_LINEBOMB && ITEM_BombLengthExtend 3)) && ITEM_SLIDE && ( ITEM_AntiDecay || ITEM_ZCrystal)"
                 },
                 {
                     "Exit": "Gallery of Souls to Sea",
